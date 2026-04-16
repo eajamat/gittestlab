@@ -1,1 +1,2 @@
 router id 100
+ router bgp 10
