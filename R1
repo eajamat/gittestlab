@@ -1,2 +1,3 @@
 router id 100
  router bgp 10
+mpls change-1
